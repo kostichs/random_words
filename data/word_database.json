@@ -1,0 +1,502 @@
+[
+  {
+    "text": "ausschlafen",
+    "translation": "выспаться",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183308",
+    "last_used": null
+  },
+  {
+    "text": "Serien bingen",
+    "translation": "смотреть сериалы запоем",
+    "language": "de",
+    "times_used": 1,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183363",
+    "last_used": null
+  },
+  {
+    "text": "nachholen",
+    "translation": "наверстать, восполнить",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183375",
+    "last_used": null
+  },
+  {
+    "text": "null Bock haben",
+    "translation": "не иметь никакого желания",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183382",
+    "last_used": null
+  },
+  {
+    "text": "holprig",
+    "translation": "неровный, шероховатый (о речи или тексте — корявый)",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183390",
+    "last_used": null
+  },
+  {
+    "text": "ausgefallen (Strom ist ausgefallen)",
+    "translation": "отключился, вышел из строя",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183397",
+    "last_used": null
+  },
+  {
+    "text": "Rückschritt",
+    "translation": "шаг назад, регресс",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183409",
+    "last_used": null
+  },
+  {
+    "text": "abgehackt",
+    "translation": "отрывистый, обрывочный (о речи)",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183415",
+    "last_used": null
+  },
+  {
+    "text": "sich merken",
+    "translation": "запомнить",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183420",
+    "last_used": null
+  },
+  {
+    "text": "voll auf einem guten Weg sein",
+    "translation": "быть на правильном пути",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183443",
+    "last_used": null
+  },
+  {
+    "text": "Gas geben",
+    "translation": "прибавить ходу, активизироваться",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183449",
+    "last_used": null
+  },
+  {
+    "text": "Lust haben, etwas zu unternehmen",
+    "translation": "хотеть что-то предпринять",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183456",
+    "last_used": null
+  },
+  {
+    "text": "inzwischen",
+    "translation": "между тем, тем временем, к настоящему моменту",
+    "language": "de",
+    "times_used": 1,
+    "times_spoken": 1,
+    "translation_spoken": 1,
+    "first_added": "2025-08-12T23:49:50.183461",
+    "last_used": "2025-08-13T00:00:39.088555"
+  },
+  {
+    "text": "Ich drücke dir die Daumen",
+    "translation": "«Я держу за тебя кулачки» (желаю удачи)",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183468",
+    "last_used": null
+  },
+  {
+    "text": "beibringen",
+    "translation": "обучать, прививать",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183473",
+    "last_used": null
+  },
+  {
+    "text": "carte blanche",
+    "translation": "карт-бланш (полная свобода действий)",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183478",
+    "last_used": null
+  },
+  {
+    "text": "grünes Licht geben",
+    "translation": "дать зелёный свет (разрешить)",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183484",
+    "last_used": null
+  },
+  {
+    "text": "offiziell",
+    "translation": "официально",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183489",
+    "last_used": null
+  },
+  {
+    "text": "umsetzen",
+    "translation": "реализовать, претворить в жизнь",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183494",
+    "last_used": null
+  },
+  {
+    "text": "aus dem Ärmel schütteln",
+    "translation": "сделать что-то легко и без подготовки",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183501",
+    "last_used": null
+  },
+  {
+    "text": "souverän",
+    "translation": "уверенный, спокойный, владеющий ситуацией",
+    "language": "de",
+    "times_used": 1,
+    "times_spoken": 1,
+    "translation_spoken": 1,
+    "first_added": "2025-08-12T23:49:50.183507",
+    "last_used": "2025-08-13T00:00:09.032463"
+  },
+  {
+    "text": "improvisieren",
+    "translation": "импровизировать",
+    "language": "de",
+    "times_used": 1,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183512",
+    "last_used": null
+  },
+  {
+    "text": "knackig",
+    "translation": "сочный, энергичный, броский",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183519",
+    "last_used": null
+  },
+  {
+    "text": "den Nagel auf den Kopf treffen",
+    "translation": "попасть в точку",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183524",
+    "last_used": null
+  },
+  {
+    "text": "vollkommen ins Schwarze treffen",
+    "translation": "полностью попасть в яблочко",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183530",
+    "last_used": null
+  },
+  {
+    "text": "ins kalte Wasser springen",
+    "translation": "решиться на новое без подготовки",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183535",
+    "last_used": null
+  },
+  {
+    "text": "wagen",
+    "translation": "осмелиться, решиться",
+    "language": "de",
+    "times_used": 1,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183541",
+    "last_used": null
+  },
+  {
+    "text": "Lampenfieber",
+    "translation": "волнение перед выступлением",
+    "language": "de",
+    "times_used": 1,
+    "times_spoken": 1,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183546",
+    "last_used": "2025-08-13T00:00:09.708896"
+  },
+  {
+    "text": "Herzklopfen",
+    "translation": "сердцебиение (волнение)",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183551",
+    "last_used": null
+  },
+  {
+    "text": "Komfortzone",
+    "translation": "зона комфорта",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183556",
+    "last_used": null
+  },
+  {
+    "text": "sich durchbeißen",
+    "translation": "пробиться, выстоять, преодолеть трудности",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183580",
+    "last_used": null
+  },
+  {
+    "text": "jemandem einen Bären aufbinden",
+    "translation": "навешать лапши на уши",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183587",
+    "last_used": null
+  },
+  {
+    "text": "jemanden veräppeln",
+    "translation": "подшутить, разыграть",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183593",
+    "last_used": null
+  },
+  {
+    "text": "auf den Arm nehmen",
+    "translation": "подшутить, слегка обмануть в шутливой форме",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183600",
+    "last_used": null
+  },
+  {
+    "text": "harmlos",
+    "translation": "безобидный",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183607",
+    "last_used": null
+  },
+  {
+    "text": "jemanden über den Tisch ziehen",
+    "translation": "обмануть, надуть, воспользоваться кем-то",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183613",
+    "last_used": null
+  },
+  {
+    "text": "hereinlegen",
+    "translation": "обмануть, подставить",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183619",
+    "last_used": null
+  },
+  {
+    "text": "ausnutzen",
+    "translation": "использовать, эксплуатировать",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183623",
+    "last_used": null
+  },
+  {
+    "text": "gesundes Misstrauen",
+    "translation": "здоровая доля недоверия",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183628",
+    "last_used": null
+  },
+  {
+    "text": "die Ohren spitzen",
+    "translation": "навострить уши",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183633",
+    "last_used": null
+  },
+  {
+    "text": "hellhörig werden",
+    "translation": "насторожиться",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183641",
+    "last_used": null
+  },
+  {
+    "text": "Alarmglocken klingeln",
+    "translation": "зазвенели тревожные звоночки",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183647",
+    "last_used": null
+  },
+  {
+    "text": "Vorsicht walten lassen",
+    "translation": "проявлять осторожность",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183652",
+    "last_used": null
+  },
+  {
+    "text": "naiv",
+    "translation": "наивный",
+    "language": "de",
+    "times_used": 1,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183660",
+    "last_used": null
+  },
+  {
+    "text": "auf die Nase fallen",
+    "translation": "потерпеть неудачу",
+    "language": "de",
+    "times_used": 1,
+    "times_spoken": 1,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183665",
+    "last_used": "2025-08-13T00:00:46.948279"
+  },
+  {
+    "text": "Einsiedlerkrebs",
+    "translation": "отшельник (букв. краб-отшельник)",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183670",
+    "last_used": null
+  },
+  {
+    "text": "sich zurückziehen",
+    "translation": "уединяться, замыкаться в себе",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183675",
+    "last_used": null
+  },
+  {
+    "text": "Türen öffnen (im übertragenen Sinn)",
+    "translation": "открывать двери (в переносном смысле — открывать новые возможности)",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183682",
+    "last_used": null
+  },
+  {
+    "text": "authentisch",
+    "translation": "подлинный, аутентичный",
+    "language": "de",
+    "times_used": 2,
+    "times_spoken": 1,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183687",
+    "last_used": "2025-08-13T00:00:28.995096"
+  },
+  {
+    "text": "hau rein!",
+    "translation": "давай! удачи! (разговорное прощание, пожелание энергии)",
+    "language": "de",
+    "times_used": 0,
+    "times_spoken": 0,
+    "translation_spoken": 0,
+    "first_added": "2025-08-12T23:49:50.183692",
+    "last_used": null
+  }
+]
