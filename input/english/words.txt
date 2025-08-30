@@ -1,0 +1,279 @@
+# English words with Russian translations
+# Format: word/phrase | russian translation
+# Lines starting with # are comments
+
+join in | присоединяться, принимать участие
+get the hang of | освоиться, начать разбираться
+take someone by surprise | застать врасплох
+move up | продвигаться по карьерной лестнице
+step up | взять на себя больше ответственности
+catch up | нагонять, догонять
+burn the candle at both ends | работать на износ
+work out | выясниться, получиться
+feel under pressure | чувствовать давление
+get used to | привыкнуть
+go over | просматривать, повторять
+get up to speed | войти в курс дела
+lean on | полагаться, опираться на
+strike a balance | находить баланс
+settle in | обживаться, привыкать
+fit in | вписываться, чувствовать себя частью
+click with (someone) | найти общий язык
+take off the mask | снять маску, перестать притворяться
+get in touch | связаться
+open up | раскрываться, делиться
+keep it low-key | оставаться в тени, не выделяться
+fly under the radar | оставаться незамеченным
+drop me a line | черкнуть, написать
+give me a shout | окликнуть, позвать (связаться)
+reach out | обратиться, связаться
+follow up | связаться повторно, вернуться к вопросу
+newcomer | новичок
+recent addition | недавнее пополнение
+celebrity | знаменитость
+still figuring out the basics | всё ещё осваиваться, разбираться в основах
+modular applications | модульные приложения
+pet project | личный проект
+all of a sudden | внезапно
+assignment | задание
+duty | обязанность
+perfectionist | перфекционист
+prestigious | престижный
+let down | разочарованный
+unsatisfied | неудовлетворённый
+train of thought | ход мыслей
+responsibilities | обязанности
+from the inside out | досконально, изнутри
+power through | пробиваться, преодолевать
+chain of thoughts  | цепочка мыслей
+time management | управление временем
+smelted | «сплавиться», сойтись вместе
+ran out of energy | выдохся
+worn out | измотанный
+drained | истощённый
+disturb / bother / interrupt | мешать, беспокоить, прерывать
+go up to (someone) | подойти к кому-то
+awkward / uncomfortable | неловкий
+make your acquaintance | познакомиться
+coworker | коллега
+show up | явиться, появиться
+catch up | встретиться и обсудить новости
+digital marketing | цифровой маркетинг
+ads / advertising | реклама
+fit in | влиться, почувствовать себя своим
+intimidated | запуганный, чувствующий давление
+self-assured | уверенный в себе
+hit it off | быстро подружиться
+large vocabulary | большой словарный запас
+at ease | чувствовать себя комфортно
+brush up on | освежить знания
+even though | хотя, несмотря на то что
+tie my life with / build my career around | связать жизнь с чем-то
+end up | в итоге оказаться
+get promoted / advance | получить повышение
+move on | перейти к новому этапу
+adapt to / get used to | адаптироваться
+settle in | обустроиться, освоиться
+vibe coding | «вайб-кодинг» (кодинг с ИИ)
+rely on | полагаться на
+figure out | разобраться
+fill in the gaps | заполнить пробелы
+look over | просмотреть, изучить
+implement new features | внедрять новые функции
+anxious | тревожный
+keep up | поспевать, не отставать
+meet up | встретиться (неформально)
+chance | шанс, возможность
+urge to do sth | желание сделать что-то
+addicted to | зависимый от
+dependent on | зависящий от
+cold turkey | резко, сразу (о прекращении привычки)
+substitute / replacement | замена
+trick your brain | обмануть мозг
+willpower | сила воли
+cheer squad | группа поддержки
+guilty pleasure | тайное удовольствие
+binge / binge-watch | запойно смотреть, делать без меры
+craving | сильное желание
+brush up on | освежить знания, подтянуть
+rely on / lean on | полагаться на
+carry out / implement | выполнять, внедрять
+workflow | рабочий процесс
+break down | разбирать на части
+lose track of | потерять нить, перестать контролировать
+settle in | обжиться, освоиться
+figure out | разобраться
+keep up with | не отставать, поспевать
+fill in the gaps | восполнить пробелы
+look over | просмотреть, проверить
+button pusher | человек-оператор, выполняющий простые действия
+push the envelope | выходить за пределы возможного, двигать границы
+daydream | грезить наяву, витать в облаках
+zone out | отключиться, выпасть из реальности
+stare / gaze | пристально смотреть
+at ease | в своей тарелке, комфортно
+boost | усиливать, повышать
+earn a living | зарабатывать на жизнь
+emerging term | новое понятие
+make myself more likeable | сделать себя более симпатичным
+become more charming | стать более обаятельным
+Have you ever…? | Ты когда-нибудь…?
+speed date / speed dating | свидание-экспресс
+make up your mind | принять решение
+opening line | первая реплика, вступительная фраза
+strangers | незнакомцы
+at ease | непринуждённо, спокойно
+occasion | случай
+open up | раскрываться, делиться
+take the initiative | проявлять инициативу
+you name it | и так далее, всё что угодно
+blackout | провал, ступор
+collection of funny stories | запас/сборник забавных историй
+spice up | оживить, приукрасить
+while I was having breakfast | пока я завтракал
+dull | скучный
+bring up a topic | затронуть тему
+blush | краснеть
+caught up in emotions | захваченный эмоциями
+smooth over | сгладить (неловкость, конфликт)
+uncomfortable | неловкий, некомфортный
+set the scene | задать сцену, описать обстановку
+exaggerate | преувеличивать
+give me a shout | дай знать, свяжись со мной
+give it a shot | попробовать, попытаться
+reach out | связаться, обратиться
+keep me posted | держи меня в курсе
+pick things up quickly | быстро усваивать
+catch on | быстро схватывать
+gesture | жест
+paraphrase | перефразировать
+talk around | объяснять обходным путём
+figure out | понять, разгадать
+charades | шарады (игра)
+give it a go | попробовать
+full of beans | очень энергичный
+peace and quiet | тишина и спокойствие
+alone time | время наедине с собой
+full house | полный дом (много людей, суета)
+wind down | расслабиться, отдохнуть
+get back to work | вернуться к работе
+back to the grind | вернуться к рутине, к работе
+to hold up (someone) | задерживать кого-то
+regional (accent) | региональный (акцент)
+distinctly | отчётливо, ясно
+pick up on | заметить, уловить
+raise the subject | поднять тему
+cross the line | перейти грань, перегнуть палку
+filler words | слова-паразиты
+empty phrases | пустые выражения
+get to the point | перейти к сути
+cut to the chase | перейти к делу
+winding me up | дразнишь меня, выводишь меня
+awkward silence | неловкая тишина
+verbal diarrhoea | словесный понос (разг.)
+ramble on | говорить без остановки, бубнить
+concise | лаконичный, сжатый
+step up your game | повысить уровень, постараться сильнее
+move up (in your job) | продвинуться по работе
+brief | краткий
+at ease | чувствовать себя комфортно
+weigh my options | взвесить варианты
+get in touch | связаться
+reach out | выйти на связь, обратиться
+put it off | откладывать (дело)
+flip the script | полностью изменить ход разговора
+going dull | становиться скучным
+hit it off | поладить, найти общий язык
+give it a shot | попробовать
+miss the mark | не попасть в цель, промахнуться (в переносном смысле)
+make up (a topic) | придумать, выдумать
+think outside the box | мыслить нестандартно
+cold turkey / go cold turkey | резко и полностью отказаться (от привычки, напр. курения)
+get up to speed | войти в курс дела, нагнать
+settle in | обустроиться, привыкнуть
+a walk in the park | лёгкое дело (иронич. «пустяки»)
+catch up | нагнать, догнать (по уровню, знаниям и т.п.)
+creature of habit | человек привычки, консерватор
+boost myself | мотивировать себя, подбодрить
+power through | пробиваться сквозь трудности, преодолевать
+stand out | выделяться
+climb the ladder (career ladder) | подниматься по карьерной лестнице
+push the envelope | раздвигать границы возможного, выходить за рамки
+think outside the box | мыслить креативно, нестандартно
+break new ground | прокладывать новые пути, делать что-то новаторское
+set myself apart | выделяться, отстраивать себя от других
+dealbreaker | решающий фактор, причина отказаться
+gotta dash | нужно бежать (разг.)
+catch you later | увидимся позже (разг.)
+hold up | задерживать (мешать, задерживать кого-то)
+skip to the good part | перейти сразу к самому интересному
+awkward | неловкий, неудобный
+beating around the bush | ходить вокруг да около
+lose your mind | сойти с ума
+pull an all-nighter | не спать всю ночь (обычно работая или готовясь)
+work on | работать над чем-то, улучшать
+magnificent | великолепный
+brilliant | блестящий, выдающийся
+go through the motions | делать что-то без интереса, механически
+solitude | уединение
+catch up | догонять, наверстывать
+keep in touch | поддерживать связь
+you name it | и так далее, и всё, что угодно
+infrastructure | инфраструктура
+take over | взять на себя, захватить, заменить
+phase out | постепенно отказываться, выводить
+swap out | заменить, подменить
+recreation | отдых, досуг
+amenities | удобства, объекты инфраструктуры
+urban sprawl | чрезмерное разрастание города
+close down | закрываться (о бизнесе, месте)
+vibrant | яркий, энергичный, живой
+intrude | вторгаться
+head out | отправляться, уходить
+farewell | прощание, прощай
+cut to the chase | перейти к сути
+rambling on | разглагольствовать, говорить слишком долго
+points of view | точки зрения
+skipped classes | прогулял занятия
+lose track of time | потерять счёт времени
+get hooked on | подсесть на, пристраститься
+urge (feel the urge) | испытывать сильное желание
+addicted to games | зависимый от игр
+keep up with | быть в курсе, не отставать
+keep up a conversation | поддерживать разговор
+monotonous | монотонный, однообразный
+memories | воспоминания
+grow up with | вырасти с чем-то
+mates | друзья, приятели
+indie game | инди-игра
+solo | в одиночку
+multiplayer | многопользовательский
+fast-paced | динамичный, быстрый
+exploring the world | исследовать мир
+carrying out tasks | выполнять задания
+back to the grind | возвращаться к рутине
+zone out | отключиться, «выпасть» из реальности
+see you around | увидимся, до встречи
+beating around the bush | ходить вокруг да около
+nostalgic | ностальгический
+overwhelmed | ошеломлённый, перегруженный
+backlog | накопившийся список, невыполненные дела
+catch up on | наверстать, догнать, восполнить
+kick back | отдохнуть, расслабиться
+homebody | домосед
+binge (bingeing) | запойно смотреть / есть, чрезмерно увлекаться
+wander | бродить, прогуливаться
+catch up | наверстать, догнать
+keep on top of | держать под контролем, быть в курсе
+brush up (on) | освежить знания, подтянуть навык
+step up | усилить, повысить уровень
+level up | прокачаться, улучшить
+me time | время для себя
+take it easy | отдохнуть, расслабиться
+potter about | возиться без дела, заниматься мелочами
+end up | в итоге оказаться, закончить чем-то
+off the mark | ошибочный, не по сути
+cooped up | запертый, застрявший внутри
+tedious | утомительный, скучный
+rather than | вместо того чтобы
+drag (it’s a drag) | обуза, скукота

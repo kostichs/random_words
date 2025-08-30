@@ -1,6 +1,6 @@
 {
-  "words_per_session": 10,
-  "playback_interval": 0,
+  "words_per_session": 50,
+  "playback_interval": 30,
   "word_range_min": 1,
   "word_range_max": 50
 }

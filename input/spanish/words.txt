@@ -1,0 +1,1005 @@
+# Spanish words with Russian translations
+# Format: word/phrase | russian translation
+# Lines starting with # are comments
+
+llamarse | называться (как зовут)
+nombre | имя
+lengua materna | родной язык
+lengua principal | основной язык
+me resulta difícil | мне трудно
+me parece fácil | мне кажется лёгким
+idioma melódico | мелодичный язык
+música latinoamericana | латиноамериканская музыка
+estoy aprendiendo a | я учусь (делать что-то)
+qué guay | как круто
+torpe | неуклюжий
+estilo de baile | стиль танца
+me pongo nervioso | я нервничаю
+variedad | разнообразие
+disfrutar | наслаждаться
+comunicarse bien | хорошо общаться
+me siento cómodo | чувствую себя комфортно
+introvertido | интроверт
+fue invitado | был приглашён
+tengo miedo de | боюсь
+estar preparado | быть готовым
+bailar a solas | танцевать в одиночку
+pasos de baile | танцевальные шаги
+movimientos | движения
+me sale bien | у меня получается
+olvidar(se) | забывать
+cometer errores | совершать ошибки
+poco a poco | постепенно
+acostumbrarse al ritmo | привыкнуть к ритму
+canción favorita | любимая песня
+me concentro en | я сосредотачиваюсь на
+debo aprender | должен научиться
+hombros | плечи
+grabar un vídeo | записывать видео
+filmar | снимать
+registrar | фиксировать, записывать
+canal de Telegram | канал в Телеграм
+sin prisa | без спешки
+me ayuda mucho | мне сильно помогает
+me olvido de | я забываю о
+equivocarse | ошибаться
+improvisar | импровизировать
+sentirse cómodo | чувствовать себя удобно
+dar vergüenza | вызывать стыд, неловкость
+soy principiante | я новичок
+comprender el nivel | понимать уровень
+señalar el error | указать на ошибку
+salir bien | получаться хорошо
+seguir practicando | продолжать практиковаться
+pedir ayuda | просить о помощи
+alguno | какой-нибудь, некоторый
+amable | любезный
+aquí | здесь
+Argentina | Аргентина
+argentino | аргентинский; аргентинец
+artículo | статья
+Buenos Aires | Буэнос-Айрес
+cigarrillo | сигарета
+contar | рассказывать
+culto | культурный
+desarrollo | развитие
+desayunar | завтракать
+descansar | отдыхать
+despacho | кабинет
+difícil | трудный
+director | директор; главный редактор
+dominar | владеть
+económico | экономический
+ejército | армия
+empezar | начинать(ся)
+entonces | тогда, в таком случае
+esperar | ждать; встречать
+esposa | жена
+estar | находиться
+éste | этот
+éxito | успех
+explicar | объяснять
+exterior | внешний
+extranjero | иностранный
+fácil | лёгкий, нетрудный
+fiesta | праздник
+francés | французский язык; француз; французский
+impresión | впечатление
+inteligente | умный
+interesante | интересный
+interior | внутренний
+invitar | приглашать
+ir | идти, ехать
+Kremlin | Кремль
+mañana | завтра; утро
+mi | мой, моя
+mucho | много
+museo | музей
+palabra | слово
+para | для
+pasar | проводить; проходить
+pensar | думать
+periodista | журналист
+pero | но
+poder | мочь
+política | политика
+poner | класть, ставить
+¿por qué? | почему?
+prensa | газета; пресса
+querer | хотеть; любить
+recibir | получать; принимать
+redacción | редакция
+relación | отношение, связь
+responder | отвечать
+ruso | русский язык; русский
+salir | выходить
+secretario | секретарь
+señor | сеньор, господин
+siempre | всегда
+sobre | о, над
+tarde | вечер
+teatro | театр
+temprano | рано
+terminar | кончать(ся), заканчивать
+todo | всё
+trabajar | работать
+trabajo | работа
+velada | вечер (праздник)
+venir | приходить, приезжать
+vez | раз
+victoria | победа
+visitar | посещать
+volver | возвращаться
+¿Cómo está usted? | Как Вы поживаете?
+Muy bien, gracias ¿y usted? | Спасибо, (очень) хорошо, а Вы?
+¡Cómo no! | Конечно! Разумеется!
+con motivo (de) | в связи с; по случаю
+con mucho gusto | с большим удовольствием
+esta mañana | сегодня утром
+esta tarde | сегодня вечером
+estar* contento (de) | быть довольным
+estar de pie | стоять
+estar ocupado | быть занятым
+estar sentado | сидеть
+hasta la vista | до свидания
+hasta mañana | до завтра
+la Gran Guerra / Patria | Великая Отечественная война
+muchas gracias | большое спасибо
+Mucho gusto | очень приятно
+Pase usted, pase usted | проходите, пожалуйста
+por primera vez | впервые
+quisiera | я хотел бы
+Rusia (la Federación Rusa) | Россия
+Siéntese usted, por favor | садитесь, пожалуйста
+Soy de Buenos Aires | Я из Буэнос-Айреса
+tomar café | пить кофе
+abuela | бабушка
+abuelo | дедушка
+abuelos | дедушка и бабушка
+agosto | август
+alegre | весёлый
+alemán | немецкий язык; немец; немецкий
+alto | высокий
+aprender | учить, изучать
+aviador | лётчик
+bajo | низкий
+blanco | белый, седой
+bonito | хороший, приятный, прелестный
+bueno | хороший, добрый; хорошо
+Bulgaria | Болгария
+casado | женатый
+casada | замужняя
+clínica | клиника
+coche | автомобиль (легковой)
+congreso | съезд, конгресс
+cumplir | исполнять, выполнять
+cuñado | шурин, деверь
+cuñada | золовка, свояченица
+cuñados | шурин и золовка
+decir | говорить, сказать
+delegación | делегация
+delgado | худой
+diplomático | дипломат; дипломатический
+durante | в течение, во время
+edad | возраст
+enérgico | энергичный
+exposición | выставка
+fábrica | завод, фабрика
+familia | семья
+feo | некрасивый
+fuera (de) | вне (чего-либо)
+fuerte | сильный, крепкий
+guapo | красивый
+hacer | делать
+hermano | брат
+hermana | сестра
+hermanos | братья; брат и сестра
+hijo | сын
+hija | дочь
+hijos | дети
+hockey | хоккей
+hombre | мужчина, человек
+ingeniero | инженер
+intérprete | переводчик
+italiano | итальянский язык; итальянец; итальянский
+joven | молодой; юноша
+juntos | вместе
+lo | это
+madre | мать
+magnífico | великолепный, превосходный
+marido | муж, супруг
+match | матч
+matrimonio | супружеская пара
+mayor | старший, взрослый
+médico | врач
+menor | младший
+Ministerio de Asuntos Exteriores | Министерство иностранных дел
+moreno | смуглый
+mujer | женщина; жена
+música | музыка
+nieto | внук
+nieta | внучка
+nietos | внуки
+niño | ребёнок, мальчик
+niña | девочка
+niños | дети
+numeroso | многочисленный
+obrero | рабочий
+ojo | глаз
+padre | отец; родители
+pariente | родственник
+parienta | родственница
+pelo | волосы
+plan | план
+politécnico | политехнический
+Polonia | Польша
+primo | двоюродный брат
+prima | двоюродная сестра
+primos | двоюродные брат и сестра
+profesión | профессия
+publicar | публиковать, издавать
+reportaje | репортаж
+reportero gráfico | фотокорреспондент
+restaurante | ресторан
+rubio | белокурый, светлый
+San Petersburgo | Санкт-Петербург
+simpático | симпатичный
+sobrino | племянник
+sobrina | племянница
+sobrinos | племянники
+soler (+ infinitivo) | иметь обыкновение что-то делать
+soltero | холостой
+soltera | незамужняя
+técnica | техника
+tener | иметь
+tío | дядя
+tía | тётя
+tíos | дядя и тётя
+todavía | ещё
+ver | видеть
+viajar (por) | путешествовать (по)
+viaje | путешествие
+viejo | старый
+celebrarlo | отпраздновать это событие
+estar casado / casada | быть женатым / замужней
+estar soltero / soltera | быть холостым / незамужней
+esta semana (este año) | на этой неделе (в этом году)
+está haciendo (escribiendo, trabajando) | делает (пишет, работает) (в настоящий момент)
+hablar con soltura | свободно говорить (на языке)
+hace calor | тепло, жарко
+hace mal tiempo | плохая погода
+ir de turista | ехать туристом
+ir en autobús (en metro) | ехать на автобусе (в метро)
+llamar por teléfono | звонить по телефону
+me llamo (se llama) | меня (его, её) зовут
+poner la TV (tele, televisión) | включать телевизор
+ser ingeniero de profesión | быть по профессии инженером
+terminar la carrera de economista | получить диплом экономиста
+tener suerte (tengo suerte) | везти (мне везёт)
+tener … años de edad | ему (ей) … лет
+tomar el metro (el autobús) | сесть в метро (в автобус)
+trabajar de intérprete | работать переводчиком
+abajo | внизу
+abrigo | пальто
+acostarse | ложиться спать
+aeropuerto | аэропорт
+afeitarse | бриться
+agregado cultural | атташе по вопросам культуры
+alegrarse (de) | радоваться (чему-либо)
+almorzar | обедать в полдень
+almuerzo | обед
+arriba | наверху
+asunto | дело
+azúcar | сахар
+bajar | спускаться
+ballet | балет
+bloc (cuaderno) de notas | блокнот
+butaca | кресло
+cada | каждый
+carpeta | папка
+computador | компьютер
+conmigo | со мной
+correspondencia | почта, корреспонденция
+corresponsal | корреспондент
+dar | давать
+departamento | отдел, ведомство
+desarme | разоружение
+desde | с, от
+despachar | забирать (почту)
+despedirse (de) | прощаться (с кем-либо)
+despertarse | просыпаться
+dormir | спать
+embajada | посольство
+encontrar(se) | находить(ся); встречаться
+irse | уходить, уезжать
+jefe de protocolo | заведующий протокольным отделом
+lavarse | умываться
+leche | молоко
+levantarse | подниматься, вставать
+llegada | приезд, прибытие
+mantequilla | сливочное масло
+máquina de escribir | пишущая машинка
+mesa de escribir | письменный стол
+México | Мексика
+oficina | учреждение, офис
+pan | хлеб
+para | для того чтобы
+pasaporte | паспорт
+pasaje | билет (на самолёт, пароход)
+pasillo | коридор
+papel | бумага
+pedir | просить
+ponerse (algo) | надевать (что-либо)
+preferir | предпочитать
+primero | сначала
+pronto | скоро, вскоре
+propuesta | предложение
+pues | поскольку, итак
+puntual | точный, пунктуальный
+quitarse (algo) | снимать (что-либо)
+resumen | резюме
+sala de conferencias | конференц-зал
+sentarse | садиться
+sentir | сожалеть
+sobre todo | в особенности, главным образом
+en cuanto | как только
+escritorio | письменный стол
+funcionario | чиновник, служащий
+guía de teléfonos | телефонный справочник
+gustar | нравиться, любить (что-либо)
+hasta | до
+informe | доклад, сообщение
+interesar | интересовать
+invitación | приглашение
+sombrero | шляпа
+subir | подниматься
+taza | чашка, чашечка
+té | чай
+tortilla | яичница; омлет
+tostada | поджаренный хлеб (тост)
+traer | приносить
+traje | костюм, платье
+verse | видеться, встречаться
+vestirse | одеваться
+visado | виза
+Lo siento mucho, no puedo asistir al almuerzo | Я очень сожалею, я не могу присутствовать на обеде
+a eso de las cinco | примерно в пять часов
+antes de hacer algo | прежде чем что-то сделать
+a menudo | часто
+a veces | иногда
+cinco días a la semana (horas al día) | пять дней в неделю (часов в день)
+dar las gracias (por) | благодарить (за что-либо)
+dar una conferencia de prensa | дать (устроить) пресс-конференцию
+dar una vuelta | прогуляться
+de acuerdo (estar de acuerdo) | согласен (быть согласным)
+después de hacer algo | после того как что-то сделано
+el día 11 (15, etc.) | одиннадцатого (пятнадцатого и т. д.) числа
+en invierno (verano) | зимой (летом)
+escribir a máquina | печатать на машинке
+hacer propuestas para el desarme | вносить предложения по разоружению
+me (te, le) gusta(n) el ballet (los bailes) | я (ты, он) люблю балет (танцы)
+salir (para) | выезжать, уезжать (куда-либо)
+tomar pan (fruta, etc.) | съесть хлеб (фрукты и т. д.)
+uno de estos días | на днях
+cerca de | близко от чего-либо / кого-либо
+lejos de | далеко от чего-либо / кого-либо
+delante de | впереди чего-либо / кого-либо, перед чем-либо / кем-либо
+detrás de | позади чего-либо / кого-либо
+dentro de | внутри чего-либо
+fuera de | вне чего-либо
+en medio de | посередине чего-либо
+encima de | сверху чего-либо, над чем-либо
+debajo de | под чем-либо
+a la derecha de | справа от чего-либо / кого-либо
+a la izquierda de | слева от чего-либо / кого-либо
+enfrente de | напротив чего-либо / кого-либо
+junto a | рядом с чем-либо / кем-либо
+agradable | приятный
+agregado de prensa | пресс-атташе
+agua | вода
+alcoba (dormitorio) | спальня
+algo | что-нибудь
+ancho | широкий
+apartamento | квартира
+arreglarse | приводить себя в порядок
+arte | искусство
+ascensor | лифт
+balcón | балкон
+bastante | достаточно
+bolso | сумка
+calefacción central | центральное отопление
+caliente | горячий
+cenar | ужинать
+cerrar | закрывать
+cocina | кухня
+comodidad | удобство
+cómodo | удобный
+cruzar | пересекать
+cuadrado | квадратный
+cuadro | картина
+cuarto | комната; cuarto de baño — ванная; cuarto de estar — гостиная
+charlar | беседовать, разговаривать
+desde luego | конечно, разумеется
+difícil | трудный
+elegir | выбирать
+en seguida | сразу, тотчас же
+entre | между
+entrevista | встреча
+escritor | писатель
+estación | станция, вокзал
+estrecho | узкий
+excursión | экскурсия
+felicitar | поздравлять
+flor | цветок
+frío | холодный; прохладительный напиток
+garaje | гараж
+gas | газ
+habitación | комната
+idioma | язык
+librería | книжный шкаф, библиотека
+literatura | литература
+mexicano | мексиканский
+moderno | современный
+momento | момент
+mueble-bar | бар (мебель)
+nada | ничего
+número | номер
+obra | произведение
+oír | слышать, услышать
+organizar | организовать
+París | Париж
+pequeño | маленький
+persona | человек, лицо
+piso | квартира; этаж
+poco | мало; немного
+poesía | поэзия, стихотворение
+popular | народный
+quedarse | оставаться
+redondo | круглый
+regalar | дарить
+repetir | повторять
+rosa | роза
+Rostov el Grande | Ростов Великий
+saber | знать (что-либо)
+samovar | самовар
+santo | именины
+sofá | софа, диван
+tiempo | время
+tomo | том
+Muchísimas gracias | Огромное спасибо
+No hay de qué | Не за что
+alguna vez | когда-нибудь
+¿Cómo se va …? | Как пройти (проехать) …?
+cualquier cosa | что-нибудь
+es que … | дело в том, что …
+esta noche | сегодня вечером
+estar invitado | быть приглашённым
+estar listo (para) | быть готовым (к чему-либо, для чего-либо)
+estar vestido | быть одетым
+felicitar en el día de su santo | поздравлять с именинами
+la semana (el año) que viene | на будущей неделе (в будущем году)
+la señora de | супруга (кого-либо)
+la señora de la casa | хозяйка дома
+los Gutiérrez | супруги Гутьеррес
+llamar a la puerta | стучать (звонить) в дверь
+llegar tarde (a) | опаздывать (куда-либо, на что-либо)
+muchas felicidades | поздравляю! (поздравляем!)
+no está bien | нехорошо
+poner el tocadiscos | включать проигрыватель
+por la tarde (la noche) | вечером (ночью)
+¡Qué Kremlin más bonito! | Какой красивый Кремль!
+ser aficionado (a) | увлекаться (чем-либо), быть любителем (чего-либо)
+sin falta | обязательно, непременно
+tardar en hacer algo | медлить (сделать что-либо с задержкой)
+tener razón | быть правым
+tener prisa | спешить
+aceptar | принимать (что-либо)
+acompañar | сопровождать
+acto | действие, акт
+actor | актёр
+actriz | актриса
+agradecer (algo) | благодарить (за что-либо)
+apagar | гасить, тушить
+aparcar | ставить, парковать машину
+aplaudir | аплодировать
+bailar | танцевать
+bailarina | балерина
+bar | бар
+bebida | питьё, напиток
+billete | билет (железнодорожный, банковский)
+buscar | искать
+butaca de patio | место в партере
+cada uno | каждый
+camarero | официант
+canapé | канапе (маленький бутерброд)
+caviar | икра
+centro | центр, середина
+cine | кинотеатр, кинематография
+cóctel | коктейль
+comedia | комедия
+comenzar | начинать(ся)
+compañía | общество, компания, труппа
+competir | соревноваться
+conocer | знать, быть знакомым
+conocido | знакомый; известный
+corbata | галстук
+corto | короткий
+cortometraje | короткометражный фильм
+creer | считать, думать
+deber | быть должным, обязанным
+dejar | оставлять
+descanso | перерыв, отдых
+desear | желать, хотеть
+diferente | различный
+dirigir(se a) | руководить; направляться (куда-либо), обращаться (к кому-либо)
+documental | документальный фильм
+drama | драма
+durar | длиться, продолжаться
+elegante | элегантный
+encender | зажигать
+entrada | вход; театральный билет
+enviar | посылать
+estrenar | ставить впервые, давать премьеру
+estreno | премьера
+fila | ряд
+film (filme) | фильм
+Francia | Франция
+género | род, вид, жанр
+gira | турне, поездка
+guardarropa | гардероб, раздевалка
+había | было, имелось (3 л. ед. ч. imperfecto de haber)
+igual | одинаковый, равный
+jugo | сок
+largo | длинный
+largometraje | полнометражный фильм
+libre | свободный
+limón | лимон
+localidad | место (в кино, театре)
+lugar | место
+luz | свет
+mineral | минеральный
+mundo | мир; земной шар
+naranja | апельсин
+ofrecer | предлагать; давать; устраивать (приём)
+ópera | опера
+orquesta | оркестр
+oscuro | тёмный
+pagar | платить
+pantalla | экран
+parecer | думаться, представляться; казаться
+parte | часть (чего-либо); серия
+pastel | пирожное
+patio de butacas | партер
+película | кинофильм, фильм
+película en blanco y negro | чёрно-белый фильм
+película en colores | цветной фильм
+placer | удовольствие
+principal | основной
+proyectar | демонстрировать (фильм)
+queso | сыр
+realizar | осуществлять
+replicar | возражать, замечать
+rublo | рубль
+sacar (el coche) | выводить машину
+sacar entradas | покупать билеты
+serie | серия
+sesión | сеанс
+sin prep | без
+sitio | место
+taquilla | билетная касса
+taquillera | кассирша
+vender | продавать
+verdad | правда
+verdadero | настоящий, истинный
+vestíbulo | вестибюль
+vestido | платье, костюм
+vino | вино
+vuelta | сдача
+wisky | виски
+acabar(se) | кончаться
+alrededores | окрестности
+amanecer | светать, рассветать
+andar | ходить
+anochecer | темнеть
+aprovechar | использовать, воспользоваться (чем-либо)
+bañarse | купаться
+bosque | лес
+botella | бутылка
+cámara fotográfica | фотоаппарат
+canción | песня
+cantar | петь
+carne | мясо
+cerveza | пиво
+cinta | лента
+comida | еда, обед
+competición | соревнование
+deporte | спорт
+deportista | спортсмен
+de prisa | быстро
+despacio | медленно
+esperar | надеяться; ждать
+fin | конец; fin de semana — конец недели, выходные дни
+funcionar | действовать, работать
+gente | народ, люди
+grabadora | магнитофон
+huevo | яйцо
+helar | морозить
+importante | важный, значительный
+internacional | международный
+jamón | ветчина
+jugar | играть; jugar al tenis — играть в теннис
+llevar | нести, брать с собой
+llover | идти (о дожде)
+mar | море
+nadar | плавать
+nevar | идти (о снеге)
+par | пара (чего-либо)
+pasar (por) | зайти, заехать (куда-либо)
+playa | пляж
+pollo | цыплёнок
+prácticamente | практически, на деле
+recordar | помнить, вспоминать; напоминать
+regata | регата
+río | река; el Moscova — Москва-река
+salchichón | колбаса
+solo | один
+sólo | только
+termo | термос
+unos cuantos | несколько
+al aire libre | на свежем воздухе
+a propósito | кстати
+de costumbre | обычно
+de modo que | так что, таким образом
+estar de vacaciones | быть в отпуске
+estar seguro (de) | быть уверенным (в чём-либо)
+hay que + infinitivo | нужно что-то сделать
+ir al campo | ехать за город
+ir de excursión | ехать на экскурсию
+ir de pesca | идти на рыбалку
+no importa | не важно, не имеет значения
+ponerse al aparato | подойти к телефону
+ponerse de acuerdo (en) | договориться (о чём-либо)
+¡Qué lástima! | Как жаль!
+sacar fotografías | фотографировать
+tener algo que hacer | быть занятым (иметь дела)
+tener un compromiso | иметь договорённость
+tocar la guitarra | играть на гитаре
+tomar baños de sol | загорать
+tomar parte (en) | принимать участие (в чём-либо)
+afición | увлечение; afición al deporte — увлечение спортом
+aficionarse (a) | увлечься (чем-либо)
+americano | американец; американский
+alguien | кто-нибудь
+ajedrez | шахматы
+aunque | хотя
+campeón | чемпион
+campeonato | чемпионат
+casi | почти
+comunicar(se con) | связываться (по телефону с кем-либо)
+conseguir | добиваться (чего-либо)
+corrida (de toros) | бой быков
+cosa | вещь
+cumplir | выполнять
+dedicar(se a) | посвящать(ся)
+derrotar | разгромить, победить
+disputarse | разыгрываться, оспариваться
+empatar | сыграть вничью
+encontrarse | чувствовать себя (bien/mal — хорошо/плохо)
+encuentro | встреча
+equipo | команда
+equitación | верховая езда
+esquiar | ходить на лыжах
+estadio | стадион
+existir | существовать
+formidable | замечательный
+fútbol | футбол
+futbolista | футболист
+gimnasio | спортивный зал
+hincha | болельщик
+importancia | важность, значение
+incluso | даже
+insistir (en) | настаивать (на чём-либо)
+juego | игра
+jugar | играть
+Londres | Лондон
+llenar | заполнять, наполнять
+molestar | беспокоить
+mundial | всемирный, мировой
+nacional | национальный
+natación | плавание
+partida | партия (в шахматах и др.)
+partido | партия (полит.); матч
+paso | шаг
+patinar | кататься на коньках
+perder | проигрывать
+piscina | бассейн
+portero | вратарь
+posibilidad | возможность
+reñido | напряжённый
+salida | выход
+salud | здоровье
+selección | сборная (команда)
+tanteo | счёт (в игре)
+tanto | очко; tanto — столько, так
+tenista | теннисист
+tiempo | тайм
+torneo | турнир
+varios | различные, несколько
+lograr | добиться (чего-либо)
+vencer | побеждать
+Encantado | С большим удовольствием
+Siento la molestia que le he causado | Сожалею, что побеспокоил вас
+¡No faltaba más! ¡Eso no tiene importancia! | Ну что вы! Это не имеет значения
+a dos pasos | в двух шагах
+a mi juicio | по моему мнению, по-моему
+aprender a + infinitivo | научиться что-либо делать
+claro está | конечно, разумеется
+coger en casa | застать дома
+con un tanteo de 3 a 2 (3:2) | со счётом 3:2
+cumplir la palabra | сдержать слово, выполнить обещание
+despachar un asunto | обсуждать, решать дело
+estar a punto de (vencer) | чуть не, вот-вот (выиграть)
+estar lleno (de) | быть полным (кем-либо, чем-либо)
+ganar al Dinamo por 3:2 | выигрывать у Динамо со счётом 3:2
+hace diez años que | уже десять лет, как; десять лет тому назад
+hacer + infinitivo | заставить что-либо делать
+hacer deporte (practicar un deporte) | заниматься спортом
+hacer un gol (meter un gol) | забить гол
+hay mil cosas que hacer | нужно многое сделать
+no hacer ni un solo gol | не забить ни одного мяча
+no hay nada … como | нет ничего лучше, чем
+por cierto | кстати
+quedar en (hacer) algo | договориться о чём-либо (что-то сделать)
+saber + infinitivo | уметь что-либо делать
+ser todo un deportista | быть настоящим спортсменом
+¡Si es un juego muy difícil! | Ведь это очень трудная игра!
+tomarse la revancha | взять реванш
+tratar de + infinitivo | пытаться что-либо сделать
+encantada de conocerte | приятно познакомиться
+por cierto | кстати
+una cosita | одна вещица, маленькая деталь (употребляется как «замечание»)
+faltar un poquito | чуть-чуть не хватать
+Asia Central | Центральная Азия
+con soltura | свободно, бегло (о языке, речи)
+facilidad | лёгкость, простота (умение)
+lengua materna | родной язык
+vocabulario | словарный запас
+dificultades | трудности
+suena melódico | звучит мелодично
+acciones terminadas en el pasado | завершённые действия в прошлом (грамматическая конструкция)
+horarios diferentes | разные расписания
+diferencia de horario | разница во времени
+practicar ambos idiomas | практиковать оба языка
+experiencias | переживания, опыт
+con cariño | с теплом, с любовью (о воспоминаниях)
+amable | любезный, дружелюбный
+ofrecer vivir en su casa | предложить пожить у себя дома
+recordar con placer / con cariño | вспоминать с удовольствием / теплотой
+habitante | житель
+llegar de Paraguay | приехать из Парагвая
+encuentra interesante (la comida) | показалась интересной
+me pareció interesante | мне показалось интересным
+chipa / sopa paraguaya | традиционные блюда Парагвая
+paella | паэлья (испанское блюдо)
+una dieta para el colesterol | диета для снижения холестерина
+probar / degustar bebidas | пробовать / дегустировать напитки
+vino tinto | красное вино
+cerveza de trigo | пшеничное пиво
+cerveza rubia | светлое пиво
+cerveza negra | тёмное пиво
+sabor fuerte / sabor suave | сильный вкус / мягкий вкус
+densa (cerveza) | густое, плотное (о напитке)
+refrescante | освежающий
+bebidas azucaradas | сладкие напитки
+té con hielo | чай со льдом
+piña colada | коктейль «Пина колада»
+trozos de piña | кусочки ананаса
+frutas tropicales | тропические фрукты
+mango / papaya / maracuyá | манго / папайя / маракуйя
+nunca he visto | никогда не видел
+plátano | банан (в Испании)
+uva | виноград
+sandía | арбуз
+cantaloupe (melón en español) | канталупа, разновидность дыни
+tener miedo de (algo) | бояться (чего-то)
+calorías | калории
+hacer deporte / ir al gimnasio | заниматься спортом / ходить в спортзал
+gimnasio | спортзал, фитнес-центр
+pesas | гантели, тяжести
+correr en la cinta | бегать на беговой дорожке
+cinta | беговая дорожка (treadmill)
+nadar para relajarme | плавать, чтобы расслабиться
+me da vergüenza | мне стыдно, неловко
+piscina | бассейн
+al aire libre | на свежем воздухе
+hobby / afición | хобби, увлечение
+clases de baile | занятия танцами
+velada | вечер (мероприятие с музыкой/танцами)
+movimientos de baile | танцевальные движения
+pasos de baile | танцевальные шаги
+pareja de baile | партнёр по танцу
+improvisar | импровизировать
+coreografía | хореография
+practicar en casa | тренироваться дома
+concentrarse (en algo) | сосредоточиться (на чём-то)
+consternar (error → corregido: concentrar) | ошибочное слово, поправка
+recuerdos | воспоминания, memory
+introvertido | интроверт, замкнутый человек
+inseguridades | неуверенности, сомнения
+acercarse a alguien | подойти, сблизиться с кем-то
+compartir la pasión | разделять страсть (увлечение)
+crear recuerdos | создавать воспоминания
+mujeres mayores / diferentes | женщины старше / другие по стилю, не подходящие
+dudar | сомневаться
+subir al escenario | выйти на сцену
+festival internacional | международный фестиваль
+por placer | ради удовольствия
+esgrima | фехтование
+sable | сабля
+florete | рапира
+espada | меч
+residencia de estudiantes | студенческое общежитие
+peligroso | опасный
+arriesgado | рискованный
+herida | рана, повреждение
+faz (arcaico) | лик, лицо (устар.)
+cara | лицо
+valiente | смелый
+valentía | храбрость
+coraje | мужество
+protección | защита
+gafas | очки
+lateral | боковая часть
+templado | умеренный (климат)
+bosque | лес
+montaña | гора
+río | река
+piel clara | светлая кожа
+madrugar | вставать рано
+perezoso | ленивый
+nocturno | ночной (о человеке: «сова»)
+patriótico | патриотичный
+zar | царь
+Edad Media | Средневековье
+significado | значение
+significación (menos común) | значимость, значение
+raro | редкий, необычный
+curioso | любопытный, занятный
+arriesgarse | рисковать
+competir por el honor | состязаться за честь
+mostrar coraje | проявить мужество
+patria | родина
+historia favorita | любимая история
+cuidarse | заботиться о себе
+refrescante | освежающий
+clima | климат
+protegerse | защищаться
+crema solar | солнцезащитный крем
+madrugada | раннее утро
+patriota | патриот
+zarina | царица
+recuerdo | воспоминание
+acostarse | ложиться спать  
+oscuro | тёмный  
+terminar | заканчивать  
+relajarse | расслабляться  
+suave | мягкий, спокойный  
+fuerte | сильный, крепкий  
+rubia (cerveza) | светлое (пиво)  
+pereza | лень  
+perezoso / vaga | ленивый / ленивая  
+aburrido | скучный  
+desanimado | без энергии, подавленный  
+animarse | воодушевляться, приободряться  
+de nuevo | снова  
+raro | странный  
+curioso | любопытный, странный  
+correa | поводок  
+pato | утка  
+elegante | элегантный  
+futuro | будущее  
+idioma | язык  
+símbolo | символ  
+simpático | симпатичный, приятный  
+tema (el) | тема  
+banal | банальный  
+perdona | извини  
+rápido | быстрый  
+encontrarse | встретиться снова  
+templo | храм
+antiguo | старый, древний
+fue construido | был построен
+proteger | защищать
+nadie protege | никто не защищает
+pared | стена
+grafiti / pintada | граффити, надпись на стене
+dibujos | рисунки
+cosas ilegales | незаконные вещи
+algo ilegal | что-то незаконное
+tienda | магазин
+pagar | платить
+aunque | хотя, даже если
+pequeño | маленький
+sorprendente | удивительный
+atrevido | смелый, дерзкий
+bailar | танцевать
+calle | улица
+semáforo en rojo | красный свет светофора
+cruzar la calle | переходить улицу
+reglas | правила
+olvidar | забывать
+correcto | правильный
+inseguro | неуверенный
+tranquilo | спокойный
+contar | рассказывать
+aplaudir | аплодировать
+correcto | правильный
+arriesgado | рискованный
+anécdota | анекдот, история
+historia divertida | весёлая история
+sincero | искренний
+relatar | рассказывать
+preguntar | спрашивать
+tarta de limón | лимонный торт
+pretérito perfecto simple | прошедшее простое время (испан.)
+hecho | факт
+científico | учёный
+cíborg | киборг
+ruidoso | шумный
+silencioso | тихий
+película | фильм
+frase | фраза
+pájaro parlante | говорящая птица
+sonido | звук
+maullar | мяукать
+gatito | котёнок
+perrito | щенок
+recoger | подобрать
+rescatar | спасти
+mascota | домашнее животное
+animal doméstico | домашнее животное
+acompañar | сопровождать
+adoptar | усыновлять / брать животное
+nos veamos | увидимся
+cómodo | удобный
+energía | энергия
+falló la alarma | будильник не сработал
+empezar del revés | начаться не с той ноги
+un lío | путаница, бардак
+llegar a tiempo | прийти вовремя
+me apetece | мне хочется
+afición | хобби, увлечение
+pasatiempo | занятие, досуг
+salir a dar una vuelta | выйти прогуляться
+pasear solo por la ciudad | гулять одному по городу
+eventos culturales | культурные мероприятия
+conectar con alguien | найти общий язык с кем-то
+sentir atracción por alguien | чувствовать влечение к кому-то
+no me atraen | они меня не привлекают
+compartir intereses | разделять интересы
+conexión real | настоящая связь
+da igual para mí | мне всё равно
+futura esposa | будущая жена
+salir con alguien | встречаться с кем-то
+tener paciencia | иметь терпение
+simpático | милый, приятный
+atractivo | привлекательный
+sensual | чувственный
+aburrido | скучный
+poco interesante | неинтересный
+lo típico | как обычно
+desayuno proteico | белковый завтрак
+colesterol | холестерин
+contar calorías | считать калории
+aprovechar | использовать (в данном контексте — не подходит для «tomar el bus»)
+antojo | сильное желание, то, что очень хочется (обычно про еду)
+echar de menos | скучать, недоставать
+evitar | избегать
+científico | учёный
+cambiar | менять
+modificar | изменять
+botón / tecla | кнопка / клавиша
+sugerir | предлагать, рекомендовать
+acordarse (de) | вспоминать
+tararear | напевать, напевать без слов
+currar | работать (разг., Испания)

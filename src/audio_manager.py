@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 from typing import Optional
 import hashlib
+import threading
 
 
 class AudioManager:
@@ -17,6 +18,8 @@ class AudioManager:
         self.audio_cache_dir = Path("data/audio_cache")
         self.audio_cache_dir.mkdir(parents=True, exist_ok=True)
         self.tts_engine = None
+        self.current_audio_thread = None
+        self.stop_audio_flag = threading.Event()
         self._initialize_tts()
     
     def _initialize_tts(self):
@@ -112,15 +115,24 @@ class AudioManager:
         try:
             # Try pygame first (recommended for background playback)
             try:
-                import pygame
-                pygame.mixer.init()
-                pygame.mixer.music.load(audio_file)
-                pygame.mixer.music.play()
+                # Suppress pygame welcome message and warnings
+                os.environ['PYGAME_HIDE_SUPPORT_PROMPT'] = '1'
+                import warnings
+                with warnings.catch_warnings():
+                    warnings.simplefilter("ignore")
+                    import pygame
+                    pygame.mixer.init()
+                    pygame.mixer.music.load(audio_file)
+                    pygame.mixer.music.play()
                 
-                # Wait for playback to complete
-                while pygame.mixer.music.get_busy():
+                # Wait for playback to complete (with interrupt capability)
+                while pygame.mixer.music.get_busy() and not self.stop_audio_flag.is_set():
                     import time
                     time.sleep(0.1)
+                
+                # If stopped by flag, stop the music
+                if self.stop_audio_flag.is_set():
+                    pygame.mixer.music.stop()
                 
                 return True
                 
@@ -152,10 +164,76 @@ class AudioManager:
     
     def speak_word(self, text: str, language: str = "en") -> bool:
         """Generate and play audio for a word"""
-        audio_file = self.generate_audio(text, language)
-        if audio_file:
-            return self.play_audio(audio_file)
-        return False
+        try:
+            audio_file = self.generate_audio(text, language)
+            if audio_file:
+                return self.play_audio(audio_file)
+            else:
+                print(f"Failed to generate audio for: {text}")
+                return False
+        except Exception as e:
+            print(f"Error in speak_word: {e}")
+            return False
+    
+    def speak_word_async(self, text: str, language: str = "en") -> bool:
+        """Generate and play audio for a word in background (non-blocking)"""
+        try:
+            # Stop any currently playing audio
+            self.stop_current_audio()
+            
+            # Reset stop flag
+            self.stop_audio_flag.clear()
+            
+            audio_file = self.generate_audio(text, language)
+            if audio_file:
+                # Start playback in separate thread
+                self.current_audio_thread = threading.Thread(
+                    target=self.play_audio, 
+                    args=(audio_file,), 
+                    daemon=True
+                )
+                self.current_audio_thread.start()
+                return True
+            else:
+                print(f"Failed to generate audio for: {text}")
+                return False
+        except Exception as e:
+            print(f"Error in speak_word_async: {e}")
+            return False
+    
+    def stop_current_audio(self):
+        """Stop currently playing audio"""
+        try:
+            # Set stop flag
+            self.stop_audio_flag.set()
+            
+            # Wait for current thread to finish (with timeout)
+            if self.current_audio_thread and self.current_audio_thread.is_alive():
+                self.current_audio_thread.join(timeout=0.5)
+            
+            # Force stop pygame if it's running
+            try:
+                import pygame
+                if pygame.mixer.get_init():
+                    pygame.mixer.music.stop()
+            except:
+                pass
+                
+        except Exception as e:
+            print(f"Error stopping audio: {e}")
+    
+    def is_audio_playing(self) -> bool:
+        """Check if audio is currently playing"""
+        try:
+            if self.current_audio_thread and self.current_audio_thread.is_alive():
+                return True
+            
+            import pygame
+            if pygame.mixer.get_init():
+                return pygame.mixer.music.get_busy()
+            return False
+        except:
+            return False
     
     def clear_cache(self):
         """Clear audio cache directory"""

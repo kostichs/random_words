@@ -66,8 +66,12 @@ das Auto | машина
 
 1. **Add Word Files**: Place .txt files with word lists in the `input/` folder
 2. **Run Application**: `python src/main.py`
-3. **Listen**: Words are automatically pronounced with configurable intervals
-4. **Stop**: Press Ctrl+C to stop
+3. **Choose Mode**: 
+   - Manual mode: Press keys to advance words
+   - Auto mode: Words play automatically with intervals
+4. **Configure**: Set number of words and timing (auto mode only)
+5. **Listen**: Words are pronounced according to your settings
+6. **Stop**: Press 'q' or Ctrl+C to stop
 
 Application automatically detects language from filename:
 - Files containing "german" or "deutsch" → German (de)
